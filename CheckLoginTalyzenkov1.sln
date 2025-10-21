@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CheckLoginTalyzenkov1", "CheckLoginTalyzenkov1.csproj", "{949E6AB1-4773-4365-8E73-B63B8765A6C6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CheckLoginTalyzenkov1Tests", "..\CheckLoginTalyzenkov1Tests\CheckLoginTalyzenkov1Tests.csproj", "{EB6A8862-7B5D-41A8-867B-9E47ABF8F8D7}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{949E6AB1-4773-4365-8E73-B63B8765A6C6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{949E6AB1-4773-4365-8E73-B63B8765A6C6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{949E6AB1-4773-4365-8E73-B63B8765A6C6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{949E6AB1-4773-4365-8E73-B63B8765A6C6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EB6A8862-7B5D-41A8-867B-9E47ABF8F8D7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EB6A8862-7B5D-41A8-867B-9E47ABF8F8D7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EB6A8862-7B5D-41A8-867B-9E47ABF8F8D7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EB6A8862-7B5D-41A8-867B-9E47ABF8F8D7}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5DC8C352-3ED6-403A-96A3-46CAE31E3290}
+	EndGlobalSection
+EndGlobal
